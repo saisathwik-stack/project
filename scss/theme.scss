@@ -1,0 +1,24 @@
+$accent: #00a6a6;
+$surface-radius: 1.25rem;
+$panel-padding: 1.35rem;
+
+.panel-card {
+  border-radius: $surface-radius;
+  padding: $panel-padding;
+
+  .section-kicker {
+    color: $accent;
+  }
+
+  .feature-list {
+    li {
+      margin-bottom: 0.35rem;
+    }
+  }
+}
+
+.metric-tile {
+  strong {
+    color: $accent;
+  }
+}
